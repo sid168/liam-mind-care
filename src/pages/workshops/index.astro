@@ -23,6 +23,7 @@ const topics = [
   "Screen addiction",
   "Mental health in high-risk industries (Oil & Gas, industrial safety)",
   "Alcohol & substance use recovery — international training for mental health professionals",
+  "Personal safety & trauma-informed awareness for at-risk youth",
 ];
 
 const organizations = [
@@ -63,6 +64,10 @@ const gallery = [
   { src: "/images/international-training/sweden-delegation-session.jpeg", caption: "Iqra Ali leading a training session on alcohol, substance use & recovery for a visiting delegation of mental health professionals from Sweden" },
   { src: "/images/international-training/sweden-delegation-group-1.jpeg", caption: "With the visiting delegation of Swedish mental health professionals after the training session" },
   { src: "/images/international-training/sweden-delegation-group-2.jpeg", caption: "Group photo with the Swedish delegation following the training on alcohol, substance use & recovery" },
+  { src: "/images/youth-protection-training/session-1.jpeg", caption: "Iqra Ali leading a personal safety and trauma-informed awareness session for at-risk youth at a protective care facility" },
+  { src: "/images/youth-protection-training/session-2.jpeg", caption: "Personal safety and trauma-informed awareness training for at-risk youth at a protective care facility" },
+  { src: "/images/youth-protection-training/session-3.jpeg", caption: "Personal safety and trauma-informed awareness training for at-risk youth at a protective care facility" },
+  { src: "/images/youth-protection-training/session-4-wide.jpeg", caption: "Personal safety and trauma-informed awareness training session underway at a protective care facility" },
 ];
 
 const workshopSubject = encodeURIComponent("Workshop Enquiry");
@@ -157,6 +162,22 @@ const workshopMailto = `mailto:${site.email}?subject=${workshopSubject}&body=${w
           </figure>
         ))}
       </div>
+
+      <figure class="mt-6 overflow-hidden rounded-xl border border-blue-200 bg-white shadow-sm">
+        <video
+          src="/videos/youth-protection-training.mp4"
+          poster="/images/youth-protection-training/video-poster.jpeg"
+          controls
+          preload="none"
+          class="aspect-video w-full bg-black"
+        >
+          Your browser does not support the video tag.
+        </video>
+        <figcaption class="p-3 text-xs text-navy-700">
+          Personal safety and trauma-informed awareness training session for at-risk youth at a protective care
+          facility
+        </figcaption>
+      </figure>
     </div>
   </section>
 
