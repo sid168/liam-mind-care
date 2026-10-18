@@ -49,6 +49,11 @@ const events = [
   "/images/events/odyssey-group-1.jpeg",
   "/images/events/odyssey-group-2.jpeg",
 ];
+const internationalTraining = [
+  { src: "/images/international-training/sweden-delegation-session.jpeg", caption: "Iqra Ali leading a training session on alcohol, substance use & recovery for a visiting delegation of mental health professionals from Sweden" },
+  { src: "/images/international-training/sweden-delegation-group-1.jpeg", caption: "With the visiting delegation of Swedish mental health professionals after the training session" },
+  { src: "/images/international-training/sweden-delegation-group-2.jpeg", caption: "Group photo with the Swedish delegation following the training on alcohol, substance use & recovery" },
+];
 ---
 
 <BaseLayout
@@ -134,6 +139,21 @@ const events = [
     <p class="mt-2 text-navy-700">Bringing mental health awareness into schools and communities.</p>
     <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
       {community.map((item) => (
+        <figure class="overflow-hidden rounded-2xl border border-blue-200 bg-white shadow-sm">
+          <img src={item.src} alt={item.caption} class="h-56 w-full object-cover" loading="lazy" />
+          <figcaption class="p-4 text-sm text-navy-700">{item.caption}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-5 py-16 md:px-8">
+    <h2 class="font-serif text-2xl font-semibold text-navy-900">International Training & Collaboration</h2>
+    <p class="mt-2 text-navy-700">
+      Training a delegation of mental health professionals from Sweden on alcohol, substance use & recovery.
+    </p>
+    <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3">
+      {internationalTraining.map((item) => (
         <figure class="overflow-hidden rounded-2xl border border-blue-200 bg-white shadow-sm">
           <img src={item.src} alt={item.caption} class="h-56 w-full object-cover" loading="lazy" />
           <figcaption class="p-4 text-sm text-navy-700">{item.caption}</figcaption>
