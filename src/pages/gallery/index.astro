@@ -55,10 +55,7 @@ const internationalTraining = [
   { src: "/images/international-training/sweden-delegation-group-2.jpeg", caption: "Group photo with the Swedish delegation following the training on alcohol, substance use & recovery" },
 ];
 const youthProtection = [
-  { src: "/images/youth-protection-training/session-1.jpeg", caption: "Personal safety and trauma-informed awareness training for at-risk youth at a protective care facility" },
-  { src: "/images/youth-protection-training/session-2.jpeg", caption: "Personal safety and trauma-informed awareness training for at-risk youth at a protective care facility" },
-  { src: "/images/youth-protection-training/session-3.jpeg", caption: "Personal safety and trauma-informed awareness training for at-risk youth at a protective care facility" },
-  { src: "/images/youth-protection-training/session-4-wide.jpeg", caption: "Personal safety and trauma-informed awareness training session underway at a protective care facility" },
+  { src: "/images/youth-protection-training/session-4-wide.jpeg", caption: "Iqra Ali delivering a personal safety and trauma-informed awareness session for at-risk youth at a protective care facility" },
 ];
 ---
 
@@ -174,7 +171,7 @@ const youthProtection = [
       <p class="mt-2 text-navy-700">
         Personal safety and trauma-informed awareness training for at-risk youth at a protective care facility.
       </p>
-      <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
+      <div class="mt-6 max-w-xl">
         {youthProtection.map((item) => (
           <figure class="overflow-hidden rounded-2xl border border-blue-200 bg-white shadow-sm">
             <img src={item.src} alt={item.caption} class="h-56 w-full object-cover" loading="lazy" />
@@ -182,21 +179,6 @@ const youthProtection = [
           </figure>
         ))}
       </div>
-      <figure class="mt-6 overflow-hidden rounded-2xl border border-blue-200 bg-white shadow-sm">
-        <video
-          src="/videos/youth-protection-training.mp4"
-          poster="/images/youth-protection-training/video-poster.jpeg"
-          controls
-          preload="none"
-          class="aspect-video w-full bg-black"
-        >
-          Your browser does not support the video tag.
-        </video>
-        <figcaption class="p-4 text-sm text-navy-700">
-          Personal safety and trauma-informed awareness training session for at-risk youth at a protective care
-          facility
-        </figcaption>
-      </figure>
     </div>
   </section>
 
