@@ -17,9 +17,8 @@ export const site = {
   serviceAreas: ["Narsingi", "Gandipet", "Manikonda", "Kokapet", "Tolichowki", "Hyderabad"],
   hours: "By appointment only",
   social: {
-    instagram: "https://instagram.com/liammindcare",
-    facebook: "https://facebook.com/liammindcare",
-    linkedin: "https://linkedin.com/company/liammindcare",
+    instagram: "https://www.instagram.com/liammindcare/",
+    linkedin: "https://in.linkedin.com/company/liam-mind-care-center-for-mental-well-being",
     googleReviews: "https://share.google/B6FWNk8AUV3TZlIs9",
   },
   url: "https://liammindcare.com",
