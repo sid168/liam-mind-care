@@ -12,6 +12,7 @@ interface Props {
   intro: string;
   heroImage: string;
   heroImageAlt: string;
+  heroPosition?: string;
   concernsTitle?: string;
   concerns: string[];
   format: { label: string; value: string }[];
@@ -26,6 +27,7 @@ const {
   intro,
   heroImage,
   heroImageAlt,
+  heroPosition = "center",
   concernsTitle = "What We Help With",
   concerns,
   format,
@@ -81,7 +83,7 @@ const breadcrumbSchema = {
         <p class="mt-4 text-navy-700">{intro}</p>
       </div>
       <div class="aspect-[4/3] w-full overflow-hidden rounded-3xl shadow-md">
-        <img src={heroImage} alt={heroImageAlt} class="h-full w-full object-cover" />
+        <img src={heroImage} alt={heroImageAlt} class="h-full w-full object-cover" style={`object-position:${heroPosition}`} />
       </div>
     </div>
   </section>
