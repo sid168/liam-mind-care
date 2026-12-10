@@ -30,8 +30,7 @@ export const site = {
   hours: "By appointment only",
   social: {
     instagram: "https://www.instagram.com/liammindcare/",
-    // Facebook page URL not provided yet — the icon stays hidden until this is filled in.
-    facebook: "",
+    facebook: "https://www.facebook.com/people/Liam-Mindcare/pfbid0vEP5N6E4dAzBZXk2esUFCRWNz4U5TJDmRZ1aidTyCJSWKhJ6YrNKEBf1w1v8Z3k1l/",
     linkedin: "https://in.linkedin.com/company/liam-mind-care-center-for-mental-well-being",
     googleReviews: "https://share.google/B6FWNk8AUV3TZlIs9",
   },
