@@ -34,7 +34,7 @@ const schema = {
   },
   areaServed: site.serviceAreas,
   priceRange: "$$",
-  sameAs: [site.social.instagram, site.social.linkedin, site.social.googleReviews],
+  sameAs: [site.social.instagram, site.social.facebook, site.social.linkedin, site.social.googleReviews].filter(Boolean),
   founder: {
     "@type": "Person",
     name: site.founder,
